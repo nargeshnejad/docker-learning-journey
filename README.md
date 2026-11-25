@@ -73,7 +73,7 @@ docker-learning-journey/
 
 ## 🤝 Connect
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+- GitHub: [nargeshnejad](https://github.com/nargeshnejad)
+- LinkedIn: [Narges Heidarinejad](https://www.linkedin.com/in/narges-heidarinejad/)
 
 ⭐ If these notes helped you, consider giving the repo a star!
