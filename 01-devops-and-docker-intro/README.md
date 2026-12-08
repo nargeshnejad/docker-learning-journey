@@ -559,4 +559,4 @@ Use a VPN/proxy; change DNS to an unblocking DNS server; or pull through a regis
 
 ---
 
-⬅️ Back to [main index](../README.md) · ➡️ Next: Session 02
+⬅️ Back to [main index](../README.md) · ➡️ Next: [Session 02](../02-docker-engine-architecture/README.md)
