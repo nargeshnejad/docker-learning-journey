@@ -17,7 +17,10 @@ Each session has its own folder with:
 | # | Topic | Key concepts | Status |
 |---|---|---|---|
 | 01 | [DevOps Fundamentals & Getting Started with Docker](./01-devops-and-docker-intro/README.md) | DevOps, CI/CD, monolith vs microservices, VMs vs containers, image / container / registry, installing Docker | ✅ Done |
-| 02 | _Coming soon_ | | ⏳ |
+| 02 | [Containers vs VMs, Docker History & Engine Architecture](./02-docker-engine-architecture/README.md) | Non-root Docker, containers vs VMs, bare metal vs VMs, LXC → libcontainer, cgroups & namespaces, dockerd / containerd / shim / runc, `docker run` flags, live restore | ✅ Done |
+| 03 | [Docker Daemon, Storage Drivers & Managing Containers](./03-container-management-and-resources/README.md) | Live restore, storage drivers, `docker ps`, CPU / memory / disk limits, `docker stats`, tagging, dangling images, `inspect`, `rm` / `rmi`, `attach` vs `exec`, `docker cp` | ✅ Done |
+| 04 | [Container Lifecycle, Images from Containers & Logging](./04-container-lifecycle-images-logging/README.md) | `stop` / `wait` / `kill` / `start` / `restart`, env vars, `logs` & `events`, `pause`, `commit`, `save` / `load`, `export` / `import`, logging drivers | ✅ Done |
+| 05 | _Coming soon_ | | ⏳ |
 
 <!--
 How to add a new session:
@@ -32,9 +35,10 @@ How to add a new session:
 
 - [x] DevOps fundamentals, CI/CD, architecture styles
 - [x] Docker installation & first containers
-- [ ] Docker Engine architecture (containerd, runc, cgroups, namespaces)
-- [ ] Running & managing containers (lifecycle, logs, exec, cp)
-- [ ] Images: tagging, inspect, save/load, commit
+- [x] Docker Engine architecture (containerd, runc, cgroups, namespaces)
+- [x] Running & managing containers (lifecycle, logs, exec, cp)
+- [x] Images: tagging, inspect, save/load, commit, export/import
+- [x] Logging & logging drivers
 - [ ] Storage: volumes, bind mounts, tmpfs
 - [ ] Networking: bridge, host, macvlan, port mapping
 - [ ] Dockerfile & best practices, multi-stage builds, distroless images
